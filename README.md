@@ -33,3 +33,7 @@ Notes
 - The CLI prints temperature in °C and a human-readable weather condition.
 
 Want more? I can add retries, pretty formatting, or an option to choose units (°C/°F). 
+
+
+## Notes
+Built as part of a CLI + GitHub Copilot assignment.
